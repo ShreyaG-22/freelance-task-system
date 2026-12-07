@@ -1,0 +1,8 @@
+Tasks posted by Rahul
+Date and Time: 20261206_194409
+--------------------
+ID: 1, Title: Design a logo, Category: Design, Budget: 1500.0, Status: ASSIGNED
+ID: 2, Title: Write 5 blog posts, Category: Writing, Budget: 2500.0, Status: ASSIGNED
+ID: 5, Title: Write 5 blog posts, Category: Writing, Budget: 2500.0, Status: OPEN
+--------------------
+Total tasks: 3

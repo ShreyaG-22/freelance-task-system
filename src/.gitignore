@@ -1,0 +1,15 @@
+# Compiled files
+out/
+bin/
+*.class
+sources.txt
+
+# Generated reports
+reports/*.txt
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
